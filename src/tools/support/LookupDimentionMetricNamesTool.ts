@@ -29,6 +29,7 @@ export class LookupDimensionMetricNames {
    * @returns Mappings of display names to API names
    */
   @tool({
+    hipaaCompliant: false,
     name: 'lookup_dimension_metric_names',
     description: `
       Converts user-friendly display names to GA4 API names for dimensions and metrics.

@@ -72,7 +72,8 @@ To add your own tool:
 - create new file in `src/tools` folder
 - add and export a class from the new file
 - add a method to the class and decorate the method with `@tools` decorator. The method accepts tools parameters and auth data as input parameters and returns any object
-- import the new file to `src/functions/OpalToolFunction.ts`
+- set `hipaaCompliant: false` in the `@tool` config, so Mark won't let the tool be enabled on HIPAA-enabled instances. Remove it only after the tool has been reviewed and confirmed HIPAA-ready
+- import the new file to `src/functions/OpalToolFunction.ts`, and update the expected tool count in `src/hipaaCompliance.test.ts`
 
 # Custom configuration and authorization
 

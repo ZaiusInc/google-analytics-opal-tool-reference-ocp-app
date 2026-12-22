@@ -33,6 +33,7 @@ export class RunReportTool {
    * @returns Report response
    */
   @tool({
+    hipaaCompliant: false,
     name: 'run_report',
     description: `
       Query Google Analytics 4 data for a specific time period with dimensions and metrics.

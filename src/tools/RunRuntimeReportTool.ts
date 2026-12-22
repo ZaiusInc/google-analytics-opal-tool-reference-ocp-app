@@ -29,6 +29,7 @@ export class RunReportTool {
    * @returns Report response
    */
   @tool({
+    hipaaCompliant: false,
     name: 'run_realtime_report',
     description: `
       Query live Google Analytics 4 data from the last 30 minutes.

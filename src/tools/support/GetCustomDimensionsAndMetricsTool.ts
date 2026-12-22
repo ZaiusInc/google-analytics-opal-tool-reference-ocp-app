@@ -16,6 +16,7 @@ export class GetCustomDimensionsAndMetricsTool {
    * @returns Custom dimensions and metrics
    */
   @tool({
+    hipaaCompliant: false,
     name: 'get_custom_dimensions_and_metrics',
     description: `
       Get the list of custom dimensions and custom metrics configured for this GA4 property.

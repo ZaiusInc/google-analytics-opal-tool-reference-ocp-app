@@ -12,6 +12,7 @@ export class GetDimensionsTool {
    * @returns Standard dimensions
    */
   @tool({
+    hipaaCompliant: false,
     name: 'get_dimensions',
     description: `
       Get the list of all standard dimensions available in Google Analytics 4.

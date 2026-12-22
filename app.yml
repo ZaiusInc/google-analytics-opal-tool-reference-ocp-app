@@ -1,7 +1,7 @@
 meta:
   app_id: opal_tool_reference_app
   display_name: Google Analytics Opal Tool Reference App
-  version: 1.0.0-dev.1
+  version: 1.0.0-dev.2
   vendor: optimizely
   summary: An example app demonstrating the use of the Opal tool function.
   support_url: https://optimizely.com
