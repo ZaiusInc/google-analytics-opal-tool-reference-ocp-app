@@ -15,6 +15,7 @@ export class GetMetricsTool {
    * @returns Standard metrics
    */
   @tool({
+    hipaaCompliant: false,
     name: 'get_metrics',
     description: `
       Get the list of all standard metrics available in Google Analytics 4.

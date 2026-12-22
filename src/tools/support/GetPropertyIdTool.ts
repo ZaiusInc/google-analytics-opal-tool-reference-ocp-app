@@ -8,6 +8,7 @@ export class GetPropertyIdTool {
    * @returns Property ID string
    */
   @tool({
+    hipaaCompliant: false,
     name: 'get_property_id',
     description: `
       Returns the Google Analytics 4 property ID that was configured during app authentication.
